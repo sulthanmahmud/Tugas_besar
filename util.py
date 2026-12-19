@@ -1,3 +1,4 @@
+ 
 """Fungsi bantu input/output untuk tampilan CLI."""
 from datetime import datetime
 
@@ -109,3 +110,5 @@ def tampilkan_pilihan(nama, daftar, kunci_label):
     print(f"  Pilihan {nama}:")
     for b in daftar:
         print(f"    {b['id']}. {b[kunci_label]}")
+
+

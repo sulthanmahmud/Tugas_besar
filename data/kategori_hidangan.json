@@ -28,10 +28,13 @@
     "id": 6,
     "nama_kategori": "Jiwa Toast",
     "is_hidangan": true
+<<<<<<< HEAD
   },
   {
     "id": 7,
     "nama_kategori": "0",
     "is_hidangan": true
+=======
+>>>>>>> 93abbafa2055d08148d8abdbcff91a292c3c7c4f
   }
 ]
