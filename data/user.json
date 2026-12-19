@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "id_role": 1,
+    "username": "admin",
+    "password": "240be518fabd2724ddb6f04eeb1da5967448d7e831c08c8fa822809f74c720a9",
+    "nama": "Andi"
+  },
+  {
+    "id": 2,
+    "id_role": 2,
+    "username": "kasir01",
+    "password": "541c5c24d47234cb84fce8681a6d1ce65c01bb82b749f727d8b7105f04c378c0",
+    "nama": "Bela"
+  },
+  {
+    "id": 3,
+    "id_role": 2,
+    "username": "kasir02",
+    "password": "86a9865358a485ee17dcf359f3d06fbaa0aeaf9b9bb43698178cf7e91e7c66cf",
+    "nama": "Citra"
+  },
+  {
+    "id": 4,
+    "id_role": 3,
+    "username": "barista01",
+    "password": "fcbc4cc38d2bd4e5a80cebf4d7a532c6345a9588778f2483f8761a84dd4af210",
+    "nama": "Dewi"
+  }
+]

@@ -1,3 +1,4 @@
+"""Menu utama Program Kasir Janji Jiwa (dipanggil dari main.py setelah login)."""
 import util
 from modul.hidangan import view as hidangan
 from modul.kategori_hidangan import view as kategori_hidangan
