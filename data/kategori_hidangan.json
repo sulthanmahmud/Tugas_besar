@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nama_kategori": "Janji Enak Kopi",
+    "is_hidangan": true
+  },
+  {
+    "id": 2,
+    "nama_kategori": "Janji Enak Tanpa Kopi",
+    "is_hidangan": true
+  },
+  {
+    "id": 3,
+    "nama_kategori": "Soerum Series",
+    "is_hidangan": true
+  },
+  {
+    "id": 4,
+    "nama_kategori": "Berry Series",
+    "is_hidangan": true
+  },
+  {
+    "id": 5,
+    "nama_kategori": "Pandan Series",
+    "is_hidangan": true
+  },
+  {
+    "id": 6,
+    "nama_kategori": "Jiwa Toast",
+    "is_hidangan": true
+  }
+]
