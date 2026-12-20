@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "id_kategori_perhitungan": 1,
+    "kategori": "Target Profit",
+    "persen": 20
+  },
+  {
+    "id": 2,
+    "id_kategori_perhitungan": 1,
+    "kategori": "Biaya Tenaga Kerja",
+    "persen": 15
+  },
+  {
+    "id": 3,
+    "id_kategori_perhitungan": 1,
+    "kategori": "Biaya Operasional",
+    "persen": 12.5
+  },
+  {
+    "id": 4,
+    "id_kategori_perhitungan": 2,
+    "kategori": "Komisi Order Online",
+    "persen": 20
+  },
+  {
+    "id": 5,
+    "id_kategori_perhitungan": 3,
+    "kategori": "Biaya Layanan",
+    "persen": 5
+  },
+  {
+    "id": 6,
+    "id_kategori_perhitungan": 4,
+    "kategori": "Pajak Restoran",
+    "persen": 10
+  }
+]

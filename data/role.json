@@ -10,5 +10,9 @@
   {
     "id": 3,
     "nama_role": "barista"
+  },
+  {
+    "id": 4,
+    "nama_role": "sul"
   }
 ]
